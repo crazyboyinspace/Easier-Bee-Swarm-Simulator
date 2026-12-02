@@ -4261,7 +4261,7 @@ function BeeSwarmSimulator(DATA){
             svg:document.getElementById('haste'),
             cooldown:document.getElementById('haste_cooldown'),
             amount:document.getElementById('haste_amount'),
-            maxCooldown:25,
+            maxCooldown:9999999,
             maxAmount:10,
             tokenLife:4,
            
@@ -4551,7 +4551,7 @@ function BeeSwarmSimulator(DATA){
             svg:document.getElementById('blueBoost'),
             cooldown:document.getElementById('blueBoost_cooldown'),
             amount:document.getElementById('blueBoost_amount'),
-            maxCooldown:25,
+            maxCooldown:9999999,
             maxAmount:10,
             tokenLife:4,
            
@@ -4575,7 +4575,7 @@ function BeeSwarmSimulator(DATA){
             svg:document.getElementById('redBoost'),
             cooldown:document.getElementById('redBoost_cooldown'),
             amount:document.getElementById('redBoost_amount'),
-            maxCooldown:25,
+            maxCooldown:9999999,
             maxAmount:10,
             tokenLife:4,
            
@@ -6592,7 +6592,7 @@ function BeeSwarmSimulator(DATA){
             cooldown:document.getElementById('tabbyLove_cooldown'),
             amount:document.getElementById('tabbyLove_amount'),
             maxCooldown:Infinity,
-            maxAmount:250,
+            maxAmount:500,
             tokenLife:16,
            
             update:(amount,player)=>{
@@ -23336,7 +23336,7 @@ function BeeSwarmSimulator(DATA){
        
         out.precomputedStats={
 
-            monsterRespawnRate:1,
+            monsterRespawnRate:5,
             bondFromTreats:1,
             nectarMultiplier:1,
             tabbyLoveStacks:1,
@@ -23364,7 +23364,7 @@ function BeeSwarmSimulator(DATA){
             hasteStacks:0,
             gliderSpeed:0,
             gliderFall:0,
-            walkSpeed:150,
+            walkSpeed:300,
             jumpPower:10,
             criticalChance:0,
             criticalPower:2,
@@ -28278,7 +28278,7 @@ function BeeSwarmSimulator(DATA){
                 name:'ticket',
                 slot:'item',
                 viewMatrix:[-11.75-4.5,35,88.25-4.5,MATH.HALF_PI+MATH.QUATER_PI,0.02],
-                cost:[(n,i=1)=>Math.min(Math.floor(5000*Math.pow(1.001,n)*i),1000000000000)+' honey'],
+                cost:[(n,i=1)=>Math.min(Math.floor(5000*Math.pow(1.0001,n)*i),1000000000000)+' honey'],
                 desc:'Can be used to purchase special items and activate machines!'
             }],
             currentIndex:0,message:'Explore Ticket Shop',currentIncrement:0,increments:[1,10,10e1,50e1]
