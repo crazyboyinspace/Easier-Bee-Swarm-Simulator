@@ -21966,7 +21966,7 @@ function BeeSwarmSimulator(DATA){
                
             },
             desc:'Pierce through flowers and bubbles with torriental waves, washing away tokens and converting pollen from bees. Swings faster and ramps up the more you pop, then unleashes tidal waves in a violent surge at 500 bubbles. Splash Balloons with tall waves to earn Tide Blessing and re-energize tidal waves with the destruction of bubbles.',
-            cost:['250000000 honey','1000 blueExtract','200 stinger','30 swirledWax','15 superSmoothie']
+            cost:['250000000 honey','100 blueExtract','150 stinger','30 swirledWax','15 superSmoothie']
         },
        
         gummyBaller:{
